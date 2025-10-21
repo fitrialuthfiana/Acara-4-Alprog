@@ -1,0 +1,370 @@
+<!DOCT<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Informasi Statistik - Kabupaten Boyolali</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: white;
+            border: 2px solid #333;
+        }
+
+        .header {
+            background-color: white;
+            padding: 15px;
+            border-bottom: 2px solid #333;
+            text-align: right;
+        }
+
+        .login-text {
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .title-section {
+            display: flex;
+            align-items: center;
+            padding: 20px;
+            border-bottom: 2px solid #333;
+            background-color: white;
+        }
+
+        .logo {
+            width: 120px;
+            min-width: 120px;
+            height: 120px;
+            margin-right: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .logo img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+
+        .title {
+            flex: 1;
+        }
+
+        .title h1 {
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .title h2 {
+            font-size: 28px;
+            font-style: italic;
+            font-weight: normal;
+        }
+
+        .content-section {
+            display: flex;
+            border-bottom: 2px solid #333;
+        }
+
+        .sidebar {
+            width: 200px;
+            min-width: 200px;
+            padding: 20px;
+            border-right: 2px solid #333;
+            background-color: white;
+        }
+
+        .sidebar h3 {
+            font-size: 14px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .sidebar ul {
+            list-style: none;
+        }
+
+        .sidebar li {
+            font-size: 12px;
+            margin-bottom: 5px;
+            line-height: 1.4;
+        }
+
+        .main-content {
+            flex: 1;
+            padding: 20px;
+            background-color: white;
+        }
+
+        .table-title {
+            background-color: #d0d0d0;
+            text-align: center;
+            padding: 10px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 11px;
+        }
+
+        th {
+            background-color: #e0e0e0;
+            border: 1px solid #999;
+            padding: 8px 5px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        td {
+            border: 1px solid #999;
+            padding: 6px 5px;
+            text-align: center;
+        }
+
+        td:first-child {
+            text-align: left;
+            padding-left: 10px;
+        }
+
+        .footer {
+            padding: 20px;
+            text-align: center;
+            background-color: white;
+        }
+
+        .footer-logo {
+            width: 100px;
+            height: 100px;
+            margin: 0 auto 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .footer-logo img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+
+        .footer-text {
+            font-size: 13px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .footer-address {
+            font-size: 11px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <span class="login-text">login</span>
+        </div>
+
+        <div class="title-section">
+            <div class="logo">
+                <img src="logo boyolali.png" alt="Logo Kabupaten Boyolali">
+            </div>
+            <div class="title">
+                <h1>SISTEM INFORMASI STATISTIK</h1>
+                <h2>KABUPATEN BOYOLALI</h2>
+            </div>
+        </div>
+
+        <div class="content-section">
+            <div class="sidebar">
+                <h3>Penduduk</h3>
+                <ul>
+                    <li>Geografi dan Iklim</li>
+                    <li>Pemerintahan</li>
+                    <li>Sosial</li>
+                    <li>Pertanian</li>
+                    <li>Industri</li>
+                    <li>Pariwisatan dan Keuangan</li>
+                </ul>
+            </div>
+
+            <div class="main-content">
+                <div class="table-title">Tabel Penduduk</div>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Kecamatan</th>
+                            <th>Luas<br>Wilayah<br>(km²)</th>
+                            <th>Jumlah<br>Penduduk<br>(jiwa)</th>
+                            <th>Kepadatan<br>Penduduk<br>(jiwa/km²)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Selo</td>
+                            <td>56,53</td>
+                            <td>30.265</td>
+                            <td>536</td>
+                        </tr>
+                        <tr>
+                            <td>Ampel</td>
+                            <td>30,31</td>
+                            <td>48.500</td>
+                            <td>1.600</td>
+                        </tr>
+                        <tr>
+                            <td>Gladagsari</td>
+                            <td>60,01</td>
+                            <td>42.936</td>
+                            <td>710</td>
+                        </tr>
+                        <tr>
+                            <td>Cepogo</td>
+                            <td>53,00</td>
+                            <td>60.509</td>
+                            <td>1.134</td>
+                        </tr>
+                        <tr>
+                            <td>Musuk</td>
+                            <td>34,51</td>
+                            <td>45.200</td>
+                            <td>1.310</td>
+                        </tr>
+                        <tr>
+                            <td>Boyolali</td>
+                            <td>26,97</td>
+                            <td>73.584</td>
+                            <td>2.779</td>
+                        </tr>
+                        <tr>
+                            <td>Mojosongo</td>
+                            <td>43,41</td>
+                            <td>62.800</td>
+                            <td>1.447</td>
+                        </tr>
+                        <tr>
+                            <td>Teras</td>
+                            <td>29,93</td>
+                            <td>38.900</td>
+                            <td>1.300</td>
+                        </tr>
+                        <tr>
+                            <td>Sawit</td>
+                            <td>17,74</td>
+                            <td>46.300</td>
+                            <td>2.610</td>
+                        </tr>
+                        <tr>
+                            <td>Banyudono</td>
+                            <td>25,51</td>
+                            <td>53.700</td>
+                            <td>2.105</td>
+                        </tr>
+                        <tr>
+                            <td>Sambi</td>
+                            <td>46,49</td>
+                            <td>47.646</td>
+                            <td>1.018</td>
+                        </tr>
+                        <tr>
+                            <td>Ngemplak</td>
+                            <td>38,52</td>
+                            <td>99.782</td>
+                            <td>2.591</td>
+                        </tr>
+                        <tr>
+                            <td>Nogosari</td>
+                            <td>55,08</td>
+                            <td>72.922</td>
+                            <td>1.315</td>
+                        </tr>
+                        <tr>
+                            <td>Simo</td>
+                            <td>48,03</td>
+                            <td>50.093</td>
+                            <td>1.035</td>
+                        </tr>
+                        <tr>
+                            <td>Karanggede</td>
+                            <td>41,75</td>
+                            <td>52.400</td>
+                            <td>1.255</td>
+                        </tr>
+                        <tr>
+                            <td>Klego</td>
+                            <td>51,87</td>
+                            <td>48.112</td>
+                            <td>921</td>
+                        </tr>
+                        <tr>
+                            <td>Andong</td>
+                            <td>54,00</td>
+                            <td>61.456</td>
+                            <td>1.119</td>
+                        </tr>
+                        <tr>
+                            <td>Kemusu</td>
+                            <td>81,42</td>
+                            <td>34.700</td>
+                            <td>423</td>
+                        </tr>
+                        <tr>
+                            <td>Wonosegoro</td>
+                            <td>51,78</td>
+                            <td>38.545</td>
+                            <td>739</td>
+                        </tr>
+                        <tr>
+                            <td>Juwangi</td>
+                            <td>72,51</td>
+                            <td>35.562</td>
+                            <td>441</td>
+                        </tr>
+                        <tr>
+                            <td>Tamansari</td>
+                            <td>30,53</td>
+                            <td>32.100</td>
+                            <td>1.052</td>
+                        </tr>
+                        <tr>
+                            <td>Wonosamodro</td>
+                            <td>58,85</td>
+                            <td>30.823</td>
+                            <td>520</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="footer">
+            <div class="footer-logo">
+                <img src="logo boyolali.png" alt="Logo Kabupaten Boyolali">
+            </div>
+            <div class="footer-text">Pemerintah Kabupaten Boyolali</div>
+            <div class="footer-address">
+                Jl. Pandanaran No. 1, Boyolali, Jawa Tengah<br>
+                Kode Pos 57311 Telp (0276) 321004
+            </div>
+        </div>
+    </div>
+</body>
+</html>
